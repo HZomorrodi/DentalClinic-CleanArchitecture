@@ -1,0 +1,26 @@
+﻿using CleanTeeth.Application.Contracts.Persistence;
+using CleanTeeth.Application.Contracts.Repositories;
+using CleanTeeth.Persistence.Repositories;
+using CleanTeeth.Persistence.UnitsOfWork;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.DependencyInjection;
+using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace CleanTeeth.Persistence
+{
+    public static class RegisterPersistenceServices
+    {
+        public static IServiceCollection AddPersistenceServices(this IServiceCollection services)
+        {
+            services.AddDbContext<CleanTeethDbContext>(options => 
+            options.UseSqlServer("name=CleanTeethConnectionString"));
+            services.AddScoped<IUnitOfWork, UnitOfWorkEFCore>();
+            services.AddScoped<IDentalOfficeRepository, DentalOfficeRepository>();
+            services.AddScoped<IPatientRepository, PatientRepository>();
+            services.AddScoped<IAppointmentRepository, AppointmentRepository>();
+            return services;
+        }
+    }
+}

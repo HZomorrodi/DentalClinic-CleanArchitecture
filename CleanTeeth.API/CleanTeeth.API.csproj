@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<UserSecretsId>875ffd55-e8d5-46c4-9647-5b327f0dc25d</UserSecretsId>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<!--<PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.0" />-->
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="10.0.2">
+			<PrivateAssets>all</PrivateAssets>
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		</PackageReference>
+		<PackageReference Include="Hangfire" Version="1.8.21" />
+		<PackageReference Include="Hangfire.Core" Version="1.8.21" />
+		<PackageReference Include="Hangfire.SqlServer" Version="1.8.21" />
+		<PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="11.9.2" />
+		<PackageReference Include="Swashbuckle.AspNetCore" Version="9.0.6" />
+		<PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.9" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\CleanTeeth.Application\CleanTeeth.Application.csproj" />
+		<ProjectReference Include="..\CleanTeeth.Infrastructure\CleanTeeth.Infrastructure.csproj" />
+		<ProjectReference Include="..\CleanTeeth.Persistence\CleanTeeth.Persistence.csproj" />
+		<ProjectReference Include="..\CleanTeeth.Security\CleanTeeth.Security.csproj" />
+	</ItemGroup>
+
+</Project>

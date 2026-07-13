@@ -1,0 +1,31 @@
+@CleanTeeth.API_HostAddress = https://localhost:7138
+
+POST {{CleanTeeth.API_HostAddress}}/api/dentaloffices
+Content-Type: application/json
+
+{
+  "name":""
+}
+
+###
+
+GET {{CleanTeeth.API_HostAddress}}/api/dentaloffices/{019CCE27-DFE5-720C-8404-CEB2E89AA469}
+
+###
+
+GET {{CleanTeeth.API_HostAddress}}/api/dentaloffices
+
+###
+
+PUT {{CleanTeeth.API_HostAddress}}/api/dentaloffices/{019cce27-dfe5-720c-8404-ceb2e89aa469}
+Content-Type: application/json
+
+{
+  "name":"Dental Office A - Updated"
+}
+
+###
+
+DELETE {{CleanTeeth.API_HostAddress}}/api/dentaloffices/{019cfc5e-fbe2-7372-89c7-dbbc1d1b97bb}
+
+###

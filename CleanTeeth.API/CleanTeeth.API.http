@@ -1,0 +1,83 @@
+﻿@CleanTeeth.API_HostAddress = https://localhost:7138
+
+POST {{CleanTeeth.API_HostAddress}}/api/dentaloffices
+Content-Type: application/json
+
+{
+  "name":"Dental Office B"
+}
+
+###
+
+GET {{CleanTeeth.API_HostAddress}}/api/dentaloffices/{019CCE27-DFE5-720C-8404-CEB2E89AA469}
+
+###
+
+GET {{CleanTeeth.API_HostAddress}}/api/dentaloffices
+
+###
+
+PUT {{CleanTeeth.API_HostAddress}}/api/dentaloffices/{019cce27-dfe5-720c-8404-ceb2e89aa469}
+Content-Type: application/json
+
+{
+  "name":"Dental Office A - Updated"
+}
+
+###
+
+DELETE {{CleanTeeth.API_HostAddress}}/api/dentaloffices/{019cd21a-8dc0-750e-97d0-eeae2d52d672}
+
+###
+
+POST {{CleanTeeth.API_HostAddress}}/api/patients
+Content-Type: application/json
+
+{
+  //CreatePatientsDTO
+}
+
+###
+
+GET {{CleanTeeth.API_HostAddress}}/api/patients
+
+###
+
+GET {{CleanTeeth.API_HostAddress}}/api/patients/{019cd783-346a-78bc-a2eb-3cc970ecfdd6}
+
+###
+
+PUT {{CleanTeeth.API_HostAddress}}/api/patients/{id}
+Content-Type: application/json
+
+{
+  //Guid
+}
+
+###
+
+DELETE {{CleanTeeth.API_HostAddress}}/api/patients/{id}
+
+###
+
+POST {{CleanTeeth.API_HostAddress}}/api/appointments
+Content-Type: application/json
+
+{
+  //CreateAppointmentDTO
+}
+
+###
+
+GET {{CleanTeeth.API_HostAddress}}/api/appointments/{id}
+
+###
+
+POST {{CleanTeeth.API_HostAddress}}/api/appointments/{id}/Complete
+Content-Type: application/json
+
+{
+  //Guid
+}
+
+###

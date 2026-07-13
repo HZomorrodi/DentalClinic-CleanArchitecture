@@ -1,0 +1,23 @@
+﻿@CleanTeeth.API_HostAddress = https://localhost:7138
+
+
+###
+POST {{CleanTeeth.API_HostAddress}}/register
+Content-Type: application/json
+
+{
+  "email" : "filipe@gmail.com",
+  "password" : "e019CD78B#"
+}
+###
+POST {{CleanTeeth.API_HostAddress}}/login
+Content-Type: application/json
+
+{
+  "email" : "filipe@gmail.com",
+  "password" : "e019CD78B#"
+}
+
+### 
+ 
+###

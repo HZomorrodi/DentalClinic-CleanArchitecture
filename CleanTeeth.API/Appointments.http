@@ -1,0 +1,25 @@
+﻿@CleanTeeth.API_HostAddress = https://localhost:7138
+
+GET {{CleanTeeth.API_HostAddress}}/api/appointments/{019CE0B7-5A72-75F7-BA73-2CA78013D4DF}
+
+###
+POST {{CleanTeeth.API_HostAddress}}/api/appointments
+Content-Type: application/json
+
+{
+  "PatientId" : "019CD736-D23C-7886-8B1A-A5C51EF02261",
+  "DentistId" : "019CD78B-9A08-7793-847C-55402ADC698F",
+  "DentalOfficeId" : "019CCE27-DFE5-720C-8404-CEB2E89AA469",
+  "Start" : "2026-03-23T09:30:00",
+  "End" : "2026-03-22T09:45:00"
+}
+
+### 
+###
+
+POST {{CleanTeeth.API_HostAddress}}/api/appointments/{019ce0b7-5a72-75f7-ba73-2ca78013d4df}/Complete
+Content-Type: application/json
+
+{ 
+  //Guid
+}
